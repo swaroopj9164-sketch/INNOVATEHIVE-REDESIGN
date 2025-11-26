@@ -1,0 +1,769 @@
+{% extends "base.html" %}
+
+{% block title %}InnovateHive - Innovating Beyond Boundaries | Web Development, AI Services, Digital Solutions{% endblock %}
+
+{% block meta_description %}InnovateHive is a forward-thinking technology company offering web development, app development, AI services, SEO, and digital solutions to empower businesses for intelligent digital growth.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="home" class="hero-section" role="banner">
+    <div class="hero-background">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="hero-highlight">INNOVATING</span><br>
+                            BEYOND BOUNDARIES
+                        </h1>
+                        <p class="hero-subtitle">
+                            We provide cutting-edge technical solutions to elevate your business. 
+                            Empowering startups, businesses, and brands to achieve intelligent digital growth.
+                        </p>
+                        <div class="hero-stats" data-aos="fade-up" data-aos-delay="300">
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="50">0</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="99">0</span>
+                                <span class="stat-label">Client Satisfaction</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="24">0</span>
+                                <span class="stat-label">Hours Support</span>
+                            </div>
+                        </div>
+                        <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
+                            <a href="#services" class="btn btn-primary btn-hero" aria-label="Explore our services">
+                                <i class="fas fa-rocket" aria-hidden="true"></i>
+                                Our Services
+                            </a>
+                            <a href="#contact" class="btn btn-outline-light btn-hero" aria-label="Get in touch with us">
+                                <i class="fas fa-comments" aria-hidden="true"></i>
+                                Get In Touch
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="hero-visual">
+                        <div class="tech-animation">
+                            <div class="floating-elements">
+                                <div class="floating-element" style="--delay: 0s; --duration: 3s;">
+                                    <i class="fab fa-react" aria-hidden="true"></i>
+                                </div>
+                                <div class="floating-element" style="--delay: 0.5s; --duration: 4s;">
+                                    <i class="fab fa-python" aria-hidden="true"></i>
+                                </div>
+                                <div class="floating-element" style="--delay: 1s; --duration: 3.5s;">
+                                    <i class="fab fa-js-square" aria-hidden="true"></i>
+                                </div>
+                                <div class="floating-element" style="--delay: 1.5s; --duration: 4.5s;">
+                                    <i class="fas fa-robot" aria-hidden="true"></i>
+                                </div>
+                                <div class="floating-element" style="--delay: 2s; --duration: 3.8s;">
+                                    <i class="fab fa-node-js" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                            <div class="central-element">
+                                <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-label="Scroll down">
+        <a href="#about" aria-label="Scroll to about section">
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about-section py-5" role="region" aria-labelledby="about-heading">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <img src="{{ url_for('static', filename='images/about-illustration.svg') }}" 
+                             alt="About InnovateHive - Digital innovation illustration" 
+                             class="img-fluid about-image">
+                        <div class="about-shape about-shape-1"></div>
+                        <div class="about-shape about-shape-2"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="about-content">
+                    <h2 id="about-heading" class="section-title">
+                        About <span class="text-primary">Us</span>
+                    </h2>
+                    <p class="section-description">
+                        InnovateHive is a forward-thinking technology and digital solutions company 
+                        committed to empowering startups, businesses, and brands to achieve intelligent 
+                        digital growth. By integrating creativity, innovation, and AI-driven strategies, 
+                        we deliver measurable and sustainable results.
+                    </p>
+                    <p class="section-description">
+                        Our mission is to transform ideas into impactful digital experiences that drive 
+                        success in the modern business landscape. We believe in pushing boundaries and 
+                        creating solutions that make a real difference.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                            <div class="feature-icon">
+                                <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Innovation First</h4>
+                                <p>We leverage cutting-edge technologies to create revolutionary solutions.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
+                            <div class="feature-icon">
+                                <i class="fas fa-users" aria-hidden="true"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Client-Centric</h4>
+                                <p>Your success is our priority. We build lasting partnerships with our clients.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Results Driven</h4>
+                                <p>We deliver measurable results that drive business growth and success.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services-section py-5 bg-light" role="region" aria-labelledby="services-heading">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 id="services-heading" class="section-title">
+                    Our <span class="text-primary">Services</span>
+                </h2>
+                <p class="section-description">
+                    We provide comprehensive digital solutions to help your business thrive in the digital age
+                </p>
+            </div>
+        </div>
+        
+        <div class="row g-4 mt-4">
+            {% for service in services %}
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="{{ loop.index * 100 }}">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="{{ service.icon }}" aria-hidden="true"></i>
+                    </div>
+                    <div class="service-content">
+                        <h4 class="service-title">{{ service.title }}</h4>
+                        <p class="service-description">{{ service.description }}</p>
+                    </div>
+                    <div class="service-overlay">
+                        <a href="{{ url_for('services') }}#{{ service.title.lower().replace(' ', '-') }}" 
+                           class="btn btn-outline-light btn-sm" aria-label="Learn more about {{ service.title }}">
+                            Learn More <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-delay="600">
+                <a href="{{ url_for('services') }}" class="btn btn-primary btn-lg" aria-label="View all services">
+                    <i class="fas fa-cogs" aria-hidden="true"></i>
+                    View All Services
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects-section py-5" role="region" aria-labelledby="projects-heading">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 id="projects-heading" class="section-title">
+                    Our <span class="text-primary">Projects</span>
+                </h2>
+                <p class="section-description">
+                    Discover our portfolio of successful digital solutions and innovative projects
+                </p>
+            </div>
+        </div>
+        
+        <div class="row g-4 mt-4">
+            {% for project in projects %}
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="{{ loop.index * 100 }}">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/' + project.image) }}" 
+                             alt="{{ project.title }} project screenshot" 
+                             class="img-fluid" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                {% if project.url != '#' %}
+                                <a href="{{ project.url }}" target="_blank" rel="noopener noreferrer" 
+                                   class="btn btn-light btn-sm" aria-label="View {{ project.title }} project">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                                    View Project
+                                </a>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">{{ project.category }}</div>
+                        <h4 class="project-title">{{ project.title }}</h4>
+                        <p class="project-description">{{ project.description }}</p>
+                        <div class="project-technologies">
+                            {% for tech in project.technologies %}
+                            <span class="tech-badge">{{ tech }}</span>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-delay="600">
+                <a href="{{ url_for('projects') }}" class="btn btn-primary btn-lg" aria-label="View all projects">
+                    <i class="fas fa-briefcase" aria-hidden="true"></i>
+                    View All Projects
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- AI Services Highlight -->
+<section class="ai-section py-5 bg-gradient" role="region" aria-labelledby="ai-heading">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 id="ai-heading" class="section-title text-white">
+                    AI Agents and <span class="text-warning">Chatbots</span>
+                </h2>
+                <p class="section-description text-white-50">
+                    Leverage the power of artificial intelligence to automate and enhance your business operations
+                </p>
+            </div>
+        </div>
+        
+        <div class="row g-4 mt-4">
+            <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="100">
+                <div class="ai-card">
+                    <div class="ai-icon">
+                        <i class="fas fa-robot" aria-hidden="true"></i>
+                    </div>
+                    <h4>AI Chatbot</h4>
+                    <p>Engage users with smart, conversational AI-powered chatbots.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="200">
+                <div class="ai-card">
+                    <div class="ai-icon">
+                        <i class="fas fa-brain" aria-hidden="true"></i>
+                    </div>
+                    <h4>AI Agent</h4>
+                    <p>Automate tasks and decision-making with intelligent agents.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="300">
+                <div class="ai-card">
+                    <div class="ai-icon">
+                        <i class="fas fa-microphone" aria-hidden="true"></i>
+                    </div>
+                    <h4>Voice Assistant</h4>
+                    <p>Implement voice-based AI systems for interactive experiences.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6" data-aos="flip-left" data-aos-delay="400">
+                <div class="ai-card">
+                    <div class="ai-icon">
+                        <i class="fas fa-cogs" aria-hidden="true"></i>
+                    </div>
+                    <h4>Automation Bot</h4>
+                    <p>Streamline repetitive tasks using advanced AI automation bots.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- AI Stats -->
+        <div class="row mt-5" data-aos="fade-up" data-aos-delay="500">
+            <div class="col-12">
+                <div class="ai-stats">
+                    <div class="ai-stat-item">
+                        <span class="ai-stat-label">Parameters:</span>
+                        <span class="ai-stat-value">1.5B</span>
+                    </div>
+                    <div class="ai-stat-item">
+                        <span class="ai-stat-label">Training Data:</span>
+                        <span class="ai-stat-value">2.8TB</span>
+                    </div>
+                    <div class="ai-stat-item">
+                        <span class="ai-stat-label">Accuracy:</span>
+                        <span class="ai-stat-value">98.7%</span>
+                    </div>
+                    <div class="ai-stat-item">
+                        <span class="ai-stat-label">Response Time:</span>
+                        <span class="ai-stat-value">47ms</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Blogs Section -->
+<section id="blogs" class="blogs-section py-5 bg-light" role="region" aria-labelledby="blogs-heading">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 id="blogs-heading" class="section-title">
+                    Latest <span class="text-primary">Blogs</span>
+                </h2>
+                <p class="section-description">
+                    Stay updated with the latest trends, insights, and innovations in technology
+                </p>
+            </div>
+        </div>
+        
+        <div class="row g-4 mt-4">
+            {% for blog in blogs %}
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="{{ loop.index * 100 }}">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="{{ url_for('static', filename='images/' + blog.image) }}" 
+                             alt="{{ blog.title }}" class="img-fluid" loading="lazy">
+                        <div class="blog-date">
+                            <span class="date-day">{{ blog.date | date }}</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-author">
+                                <i class="fas fa-user" aria-hidden="true"></i>
+                                {{ blog.author }}
+                            </span>
+                            <span class="blog-date-text">
+                                <i class="fas fa-calendar" aria-hidden="true"></i>
+                                {{ blog.date | date }}
+                            </span>
+                        </div>
+                        <h4 class="blog-title">
+                            <a href="{{ blog.url }}" aria-label="Read: {{ blog.title }}">{{ blog.title }}</a>
+                        </h4>
+                        <p class="blog-excerpt">{{ blog.excerpt }}</p>
+                        <a href="{{ blog.url }}" class="blog-read-more" aria-label="Read more about {{ blog.title }}">
+                            Read More <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            {% endfor %}
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-delay="600">
+                <a href="{{ url_for('blogs') }}" class="btn btn-primary btn-lg" aria-label="View all blog posts">
+                    <i class="fas fa-blog" aria-hidden="true"></i>
+                    View All Blogs
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="testimonials-section py-5" role="region" aria-labelledby="testimonials-heading">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 id="testimonials-heading" class="section-title">
+                    What Our <span class="text-primary">Clients Say</span>
+                </h2>
+                <p class="section-description">
+                    Valuable words from our satisfied customers who trusted us with their digital journey
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12" data-aos="fade-up" data-aos-delay="200">
+                <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        {% for testimonial in testimonials %}
+                        <button type="button" data-bs-target="#testimonialsCarousel" 
+                                data-bs-slide-to="{{ loop.index0 }}" 
+                                class="{% if loop.first %}active{% endif %}"
+                                aria-current="{% if loop.first %}true{% endif %}" 
+                                aria-label="Slide {{ loop.index }}"></button>
+                        {% endfor %}
+                    </div>
+                    <div class="carousel-inner">
+                        {% for testimonial in testimonials %}
+                        <div class="carousel-item {% if loop.first %}active{% endif %}">
+                            <div class="testimonial-item">
+                                <div class="testimonial-content">
+                                    <div class="testimonial-quote">
+                                        <i class="fas fa-quote-left" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="testimonial-text">{{ testimonial.testimonial }}</p>
+                                    <div class="testimonial-rating">
+                                        {% for i in range(testimonial.rating) %}
+                                        <i class="fas fa-star" aria-hidden="true"></i>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <img src="{{ url_for('static', filename='images/' + testimonial.image) }}" 
+                                             alt="{{ testimonial.name }}" loading="lazy">
+                                    </div>
+                                    <div class="author-info">
+                                        <h5 class="author-name">{{ testimonial.name }}</h5>
+                                        <p class="author-position">{{ testimonial.position }}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next" aria-label="Next testimonial">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Process Section -->
+<section class="process-section py-5 bg-light" role="region" aria-labelledby="process-heading">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 id="process-heading" class="section-title">
+                    Our <span class="text-primary">Process</span>
+                </h2>
+                <p class="section-description">
+                    From concept to deployment, we follow a proven methodology to deliver exceptional results
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="process-timeline">
+                    <div class="process-step" data-aos="fade-right" data-aos-delay="100">
+                        <div class="process-icon">
+                            <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                        </div>
+                        <div class="process-content">
+                            <h4>Planning</h4>
+                            <p>Laying the foundation with strategy and innovation</p>
+                        </div>
+                        <div class="process-number">01</div>
+                    </div>
+                    
+                    <div class="process-step" data-aos="fade-left" data-aos-delay="200">
+                        <div class="process-icon">
+                            <i class="fas fa-palette" aria-hidden="true"></i>
+                        </div>
+                        <div class="process-content">
+                            <h4>Designing</h4>
+                            <p>Creating visually stunning and user-friendly interfaces</p>
+                        </div>
+                        <div class="process-number">02</div>
+                    </div>
+                    
+                    <div class="process-step" data-aos="fade-right" data-aos-delay="300">
+                        <div class="process-icon">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                        </div>
+                        <div class="process-content">
+                            <h4>Coding</h4>
+                            <p>Developing robust and scalable solutions</p>
+                        </div>
+                        <div class="process-number">03</div>
+                    </div>
+                    
+                    <div class="process-step" data-aos="fade-left" data-aos-delay="400">
+                        <div class="process-icon">
+                            <i class="fas fa-bug" aria-hidden="true"></i>
+                        </div>
+                        <div class="process-content">
+                            <h4>Testing</h4>
+                            <p>Ensuring flawless functionality and performance</p>
+                        </div>
+                        <div class="process-number">04</div>
+                    </div>
+                    
+                    <div class="process-step" data-aos="fade-right" data-aos-delay="500">
+                        <div class="process-icon">
+                            <i class="fas fa-rocket" aria-hidden="true"></i>
+                        </div>
+                        <div class="process-content">
+                            <h4>Deploying</h4>
+                            <p>Launching your project successfully</p>
+                        </div>
+                        <div class="process-number">05</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section py-5" role="region" aria-labelledby="contact-heading">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 id="contact-heading" class="section-title">
+                    Contact <span class="text-primary">Us</span>
+                </h2>
+                <p class="section-description">
+                    We'd love to hear about your project. Let's discuss how we can help you achieve your goals.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-8 mx-auto">
+                <div class="contact-form-wrapper" data-aos="fade-up" data-aos-delay="200">
+                    <form class="contact-form" method="POST" action="{{ url_for('contact') }}" id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" name="name" 
+                                           placeholder="Your Name" required aria-describedby="name-help">
+                                    <div id="name-help" class="form-text">Please enter your full name</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" name="email" 
+                                           placeholder="your.email@example.com" required aria-describedby="email-help">
+                                    <div id="email-help" class="form-text">We'll never share your email</div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" name="subject" 
+                                           placeholder="How can we help you?" required aria-describedby="subject-help">
+                                    <div id="subject-help" class="form-text">Brief description of your inquiry</div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" name="message" rows="5" 
+                                              placeholder="Tell us about your project..." required 
+                                              aria-describedby="message-help"></textarea>
+                                    <div id="message-help" class="form-text">Please provide details about your requirements</div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="privacy" required>
+                                    <label class="form-check-label" for="privacy">
+                                        I agree to the <a href="#" class="text-primary">Privacy Policy</a> and 
+                                        <a href="#" class="text-primary">Terms of Service</a>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg" aria-describedby="submit-help">
+                                    <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                    Send Message
+                                </button>
+                                <div id="submit-help" class="form-text">We'll respond within 24 hours</div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Contact Info -->
+        <div class="row mt-5">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </div>
+                    <h4>Email Us</h4>
+                    <p>
+                        <a href="mailto:innovatehive7@gmail.com" aria-label="Send email to InnovateHive">
+                            innovatehive7@gmail.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                    </div>
+                    <h4>Call Us</h4>
+                    <p>
+                        <a href="tel:+918767555945" aria-label="Call +91 8767555945">+91 8767555945</a><br>
+                        <a href="tel:+917517326752" aria-label="Call +91 75173 26752">+91 75173 26752</a>
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                    </div>
+                    <h4>Connect</h4>
+                    <p>
+                        <a href="https://www.linkedin.com/company/innovatehive-tech-solution/" 
+                           target="_blank" rel="noopener noreferrer" 
+                           aria-label="Connect with us on LinkedIn">
+                            LinkedIn Profile
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block additional_js %}
+<script>
+// Initialize AOS
+AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true,
+    offset: 100
+});
+
+// Counter animation for hero stats
+function animateCounter(element, target) {
+    let current = 0;
+    const increment = target / 100;
+    const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+            current = target;
+            clearInterval(timer);
+        }
+        element.textContent = Math.floor(current) + (target === 99 ? '%' : target === 24 ? '/7' : '+');
+    }, 20);
+}
+
+// Trigger counter animation when hero section is in view
+const observerOptions = {
+    threshold: 0.5,
+    rootMargin: '0px'
+};
+
+const heroObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            statNumbers.forEach(stat => {
+                const target = parseInt(stat.dataset.count);
+                animateCounter(stat, target);
+            });
+            heroObserver.unobserve(entry.target);
+        }
+    });
+}, observerOptions);
+
+// Start observing hero section
+const heroSection = document.querySelector('.hero-section');
+if (heroSection) {
+    heroObserver.observe(heroSection);
+}
+
+// Newsletter form submission
+document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const email = document.getElementById('newsletterEmail').value;
+    const button = this.querySelector('button');
+    const originalText = button.innerHTML;
+    
+    // Show loading state
+    button.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Subscribing...';
+    button.disabled = true;
+    
+    // Simulate API call (replace with actual implementation)
+    fetch('/api/newsletter', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ email: email })
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            // Show success message
+            this.innerHTML = '<div class="alert alert-success"><i class="fas fa-check" aria-hidden="true"></i> ' + data.message + '</div>';
+        } else {
+            throw new Error(data.message);
+        }
+    })
+    .catch(error => {
+        // Reset form and show error
+        button.innerHTML = originalText;
+        button.disabled = false;
+        alert('Error: ' + error.message);
+    });
+});
+
+// Contact form enhancement
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    const button = this.querySelector('button[type="submit"]');
+    const originalText = button.innerHTML;
+    
+    // Show loading state
+    button.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Sending...';
+    button.disabled = true;
+    
+    // Let the form submit normally, but provide visual feedback
+    setTimeout(() => {
+        button.innerHTML = originalText;
+        button.disabled = false;
+    }, 2000);
+});
+</script>
+{% endblock %}

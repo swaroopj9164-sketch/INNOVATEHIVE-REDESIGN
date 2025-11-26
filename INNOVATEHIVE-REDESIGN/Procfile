@@ -1,0 +1,2 @@
+# Procfile for deployment platforms like Heroku, Railway
+web: gunicorn app:app

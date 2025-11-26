@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{% block meta_description %}InnovateHive - Forward-thinking technology and digital solutions company committed to empowering startups, businesses, and brands to achieve intelligent digital growth.{% endblock %}">
+    <meta name="keywords" content="{% block meta_keywords %}web development, app development, AI services, digital marketing, SEO, graphic design, business analysis{% endblock %}">
+    <meta name="author" content="InnovateHive">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ request.url }}">
+    <meta property="og:title" content="{% block og_title %}InnovateHive - Innovating Beyond Boundaries{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Forward-thinking technology and digital solutions company{% endblock %}">
+    <meta property="og:image" content="{{ url_for('static', filename='images/og-image.jpg') }}">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="{{ request.url }}">
+    <meta property="twitter:title" content="{% block twitter_title %}InnovateHive - Innovating Beyond Boundaries{% endblock %}">
+    <meta property="twitter:description" content="{% block twitter_description %}Forward-thinking technology and digital solutions company{% endblock %}">
+    <meta property="twitter:image" content="{{ url_for('static', filename='images/og-image.jpg') }}">
+
+    <title>{% block title %}InnovateHive - Innovating Beyond Boundaries{% endblock %}</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='images/apple-touch-icon.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='images/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='images/favicon-16x16.png') }}">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Additional CSS -->
+    {% block additional_css %}{% endblock %}
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "InnovateHive",
+        "url": "{{ request.url_root }}",
+        "logo": "{{ url_for('static', filename='images/logo.svg', _external=True) }}",
+        "description": "Forward-thinking technology and digital solutions company committed to empowering startups, businesses, and brands to achieve intelligent digital growth.",
+        "foundingDate": "2020",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-8767555945",
+            "contactType": "Customer Service",
+            "email": "innovatehive7@gmail.com"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "IN"
+        },
+        "sameAs": [
+            "https://www.facebook.com/share/1Cb9JdMD49/",
+            "https://x.com/innovatehive7",
+            "https://www.instagram.com/innovatehive.in/",
+            "https://www.linkedin.com/company/innovatehive-tech-solution/"
+        ]
+    }
+    </script>
+</head>
+
+<body class="d-flex flex-column h-100 dark-theme">
+    <!-- Skip to main content for accessibility -->
+    <a class="sr-only sr-only-focusable" href="#main-content">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNavbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="{{ url_for('home') }}" aria-label="InnovateHive - Home">
+                <img src="{{ url_for('static', filename='images/logo.svg') }}" alt="InnovateHive Logo" class="navbar-logo">
+                <span class="brand-text">InnovateHive</span>
+            </a>
+            
+            <!-- Mobile menu button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}#home" aria-label="Home section">
+                            <i class="fas fa-home" aria-hidden="true"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}#about" aria-label="About section">
+                            <i class="fas fa-info-circle" aria-hidden="true"></i> About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}#services" aria-label="Services section">
+                            <i class="fas fa-cogs" aria-hidden="true"></i> Services
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}#projects" aria-label="Projects section">
+                            <i class="fas fa-briefcase" aria-hidden="true"></i> Projects
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}#blogs" aria-label="Blogs section">
+                            <i class="fas fa-blog" aria-hidden="true"></i> Blogs
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}#testimonials" aria-label="Testimonials section">
+                            <i class="fas fa-comments" aria-hidden="true"></i> Testimonials
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}#contact" aria-label="Contact section">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> Contact
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle ms-3" id="themeToggle" type="button" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun theme-icon light-icon" id="lightIcon"></i>
+                    <i class="fas fa-moon theme-icon dark-icon" id="darkIcon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <div class="flash-messages" id="flashMessages" role="alert" aria-live="polite">
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ 'danger' if category == 'error' else 'success' }} alert-dismissible fade show" role="alert">
+                        <i class="fas fa-{{ 'exclamation-triangle' if category == 'error' else 'check-circle' }}" aria-hidden="true"></i>
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <!-- Main Content -->
+    <main class="flex-shrink-0" id="main-content" role="main">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="btn-back-to-top" id="backToTop" aria-label="Scroll to top of page" title="Back to Top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5 mt-auto" role="contentinfo">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title">About InnovateHive</h5>
+                        <p class="footer-text">
+                            A forward-thinking technology and digital solutions company committed to 
+                            empowering startups, businesses, and brands to achieve intelligent digital growth.
+                        </p>
+                        <div class="social-links" role="group" aria-label="Social media links">
+                            <a href="https://www.facebook.com/share/1Cb9JdMD49/" class="social-link" aria-label="Follow us on Facebook" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://x.com/innovatehive7" class="social-link" aria-label="Follow us on Twitter" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-twitter" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.instagram.com/innovatehive.in/" class="social-link" aria-label="Follow us on Instagram" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/company/innovatehive-tech-solution/" class="social-link" aria-label="Connect with us on LinkedIn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://wa.me/917517326752" class="social-link" aria-label="Chat with us on WhatsApp" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="{{ url_for('home') }}" aria-label="Go to Home page">Home</a></li>
+                            <li><a href="{{ url_for('about') }}" aria-label="Learn About us">About</a></li>
+                            <li><a href="{{ url_for('services') }}" aria-label="View our Services">Services</a></li>
+                            <li><a href="{{ url_for('projects') }}" aria-label="View our Projects">Projects</a></li>
+                            <li><a href="{{ url_for('blogs') }}" aria-label="Read our Blogs">Blogs</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title">Services</h5>
+                        <ul class="footer-links">
+                            <li><a href="{{ url_for('services') }}#web-development" aria-label="Website Development services">Website Development</a></li>
+                            <li><a href="{{ url_for('services') }}#app-development" aria-label="App Development services">App Development</a></li>
+                            <li><a href="{{ url_for('services') }}#seo" aria-label="SEO services">Website SEO</a></li>
+                            <li><a href="{{ url_for('services') }}#ai-services" aria-label="AI services">AI Services</a></li>
+                            <li><a href="{{ url_for('services') }}#graphic-design" aria-label="Graphic Design services">Graphic Design</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title">Contact Info</h5>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <a href="mailto:innovatehive7@gmail.com" aria-label="Send us an email">innovatehive7@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                                <a href="tel:+918767555945" aria-label="Call us at +91 8767555945">+91 8767555945</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                                <a href="tel:+917517326752" aria-label="Call us at +91 75173 26752">+91 75173 26752</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Newsletter Signup -->
+            <div class="row mt-4">
+                <div class="col-lg-6">
+                    <div class="newsletter-section">
+                        <h5 class="footer-title">Stay Updated</h5>
+                        <p class="footer-text">Subscribe to our newsletter for latest updates and insights.</p>
+                        <form class="newsletter-form" id="newsletterForm" aria-label="Newsletter signup">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email" 
+                                       aria-label="Email address for newsletter" required id="newsletterEmail">
+                                <button class="btn btn-primary" type="submit" aria-label="Subscribe to newsletter">
+                                    <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                    Subscribe
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="footer-divider">
+            
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="copyright-text">
+                        &copy; 2025 InnovateHive. All rights reserved. 
+                        Built with ❤️ for the digital future.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/7517326752" target="_blank" rel="noopener noreferrer" 
+           aria-label="Chat with us on WhatsApp" class="whatsapp-button">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Moment.js for date formatting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    <!-- Additional JavaScript -->
+    {% block additional_js %}{% endblock %}
+
+    <!-- Google Analytics / Performance Monitoring (Add your tracking code here) -->
+    {% block analytics %}{% endblock %}
+</body>
+</html>

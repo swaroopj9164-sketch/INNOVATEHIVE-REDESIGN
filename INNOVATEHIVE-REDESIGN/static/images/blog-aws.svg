@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="awsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9500"/>
+      <stop offset="100%" style="stop-color:#ff7300"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#awsBg)" rx="10"/>
+  <g transform="translate(300,150)">
+    <rect x="-80" y="-30" width="160" height="60" fill="rgba(255,255,255,0.9)" rx="8"/>
+    <text x="0" y="-5" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">
+      AWS
+    </text>
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#666">
+      Cloud Computing
+    </text>
+  </g>
+  <text x="300" y="350" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="white">
+    AWS Cloud Solutions
+  </text>
+</svg>

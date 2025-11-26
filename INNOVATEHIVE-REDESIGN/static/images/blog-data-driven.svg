@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+    <defs>
+        <linearGradient id="dataDrivenBg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="dataAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#fcb69f;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <rect width="400" height="250" fill="url(#dataDrivenBg)"/>
+    <rect x="30" y="30" width="340" height="180" rx="10" fill="white" opacity="0.95"/>
+    
+    <!-- Database Icon -->
+    <rect x="60" y="60" width="40" height="60" rx="5" fill="url(#dataAccent)" opacity="0.8"/>
+    <ellipse cx="80" cy="60" rx="20" ry="5" fill="url(#dataAccent)"/>
+    <ellipse cx="80" cy="75" rx="20" ry="5" fill="url(#dataAccent)" opacity="0.7"/>
+    <ellipse cx="80" cy="90" rx="20" ry="5" fill="url(#dataAccent)" opacity="0.7"/>
+    <ellipse cx="80" cy="105" rx="20" ry="5" fill="url(#dataAccent)" opacity="0.7"/>
+    <ellipse cx="80" cy="120" rx="20" ry="5" fill="url(#dataAccent)"/>
+    
+    <!-- Analytics Dashboard -->
+    <rect x="130" y="60" width="220" height="120" fill="#f8f9fa" rx="5"/>
+    
+    <!-- Charts -->
+    <circle cx="170" cy="90" r="15" fill="none" stroke="url(#dataAccent)" stroke-width="3"/>
+    <path d="M 160 90 A 15 15 0 0 1 185 90" fill="none" stroke="url(#dataDrivenBg)" stroke-width="8"/>
+    
+    <!-- Line Chart -->
+    <polyline points="210,120 230,100 250,110 270,85 290,95 310,75" 
+              fill="none" stroke="url(#dataDrivenBg)" stroke-width="3"/>
+    <circle cx="210" cy="120" r="3" fill="url(#dataAccent)"/>
+    <circle cx="230" cy="100" r="3" fill="url(#dataAccent)"/>
+    <circle cx="250" cy="110" r="3" fill="url(#dataAccent)"/>
+    <circle cx="270" cy="85" r="3" fill="url(#dataAccent)"/>
+    <circle cx="290" cy="95" r="3" fill="url(#dataAccent)"/>
+    <circle cx="310" cy="75" r="3" fill="url(#dataAccent)"/>
+    
+    <!-- KPI Boxes -->
+    <rect x="140" y="140" width="40" height="25" rx="3" fill="url(#dataAccent)" opacity="0.3"/>
+    <rect x="190" y="140" width="40" height="25" rx="3" fill="url(#dataAccent)" opacity="0.3"/>
+    <rect x="240" y="140" width="40" height="25" rx="3" fill="url(#dataAccent)" opacity="0.3"/>
+    <rect x="290" y="140" width="40" height="25" rx="3" fill="url(#dataAccent)" opacity="0.3"/>
+    
+    <!-- Title -->
+    <text x="200" y="45" text-anchor="middle" fill="#333" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Data-Driven Business Decisions</text>
+    
+    <!-- Labels -->
+    <text x="80" y="140" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="10">Data Storage</text>
+    <text x="160" y="157" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="8">ROI</text>
+    <text x="210" y="157" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="8">Growth</text>
+    <text x="260" y="157" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="8">Users</text>
+    <text x="310" y="157" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="8">Revenue</text>
+    
+    <!-- Bottom text -->
+    <text x="200" y="235" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Unlock Insights from Your Data</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+    <defs>
+        <linearGradient id="designBg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="designAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <rect width="400" height="250" fill="url(#designBg)"/>
+    <rect x="30" y="30" width="340" height="180" rx="10" fill="white" opacity="0.95"/>
+    
+    <!-- Design Tools -->
+    <rect x="60" y="60" width="30" height="40" rx="5" fill="url(#designAccent)" opacity="0.8"/>
+    <circle cx="75" cy="75" r="5" fill="white"/>
+    <rect x="65" y="85" width="20" height="3" fill="white"/>
+    <rect x="65" y="92" width="15" height="3" fill="white"/>
+    
+    <!-- Color Palette -->
+    <rect x="110" y="60" width="15" height="15" fill="#FF6B6B"/>
+    <rect x="110" y="80" width="15" height="15" fill="#4ECDC4"/>
+    <rect x="110" y="100" width="15" height="15" fill="#45B7D1"/>
+    <rect x="110" y="120" width="15" height="15" fill="#FFA726"/>
+    <rect x="110" y="140" width="15" height="15" fill="#AB47BC"/>
+    
+    <!-- User Interface Mockup -->
+    <rect x="150" y="60" width="180" height="100" rx="5" fill="#f8f9fa"/>
+    <rect x="155" y="65" width="170" height="20" fill="url(#designAccent)" opacity="0.3"/>
+    <circle cx="165" cy="75" r="3" fill="url(#designAccent)"/>
+    <rect x="175" y="72" width="60" height="6" fill="#333" opacity="0.7"/>
+    
+    <!-- Content blocks -->
+    <rect x="160" y="95" width="50" height="30" fill="url(#designAccent)" opacity="0.2"/>
+    <rect x="220" y="95" width="50" height="30" fill="url(#designAccent)" opacity="0.2"/>
+    <rect x="280" y="95" width="40" height="30" fill="url(#designAccent)" opacity="0.2"/>
+    
+    <!-- Engagement metrics -->
+    <rect x="160" y="135" width="160" height="15" fill="#e9ecef"/>
+    <rect x="160" y="135" width="120" height="15" fill="url(#designAccent)" opacity="0.6"/>
+    
+    <!-- Heart icons for engagement -->
+    <path d="M 100 160 C 95 155, 85 155, 85 165 C 85 155, 75 155, 70 160 C 70 170, 85 185, 100 185 C 115 185, 130 170, 130 160 C 125 155, 115 155, 115 165 C 115 155, 105 155, 100 160" fill="url(#designBg)"/>
+    <path d="M 140 170 C 137 167, 131 167, 131 173 C 131 167, 125 167, 122 170 C 122 176, 131 185, 140 185 C 149 185, 158 176, 158 170 C 155 167, 149 167, 149 173 C 149 167, 143 167, 140 170" fill="url(#designBg)"/>
+    
+    <!-- Title -->
+    <text x="200" y="45" text-anchor="middle" fill="#333" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Design for User Engagement</text>
+    
+    <!-- Labels -->
+    <text x="75" y="115" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="9">Design Tools</text>
+    <text x="117" y="175" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="9">Palette</text>
+    <text x="240" y="175" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="9">User Interface</text>
+    <text x="240" y="157" text-anchor="middle" fill="#666" font-family="Arial, sans-serif" font-size="8">75% Engagement</text>
+    
+    <!-- Bottom text -->
+    <text x="200" y="235" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Creating Engaging User Experiences</text>
+</svg>

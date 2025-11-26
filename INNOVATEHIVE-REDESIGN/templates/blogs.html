@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Blog - InnovateHive{% endblock %}
+
+{% block content %}
+<!-- Blog Hero Section -->
+<section class="hero-section bg-gradient text-white py-5">
+    <div class="container">
+        <div class="row align-items-center min-vh-50">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="display-4 fw-bold mb-4" data-aos="fade-up">
+                    Our Blog
+                </h1>
+                <p class="lead mb-4" data-aos="fade-up" data-aos-delay="100">
+                    Stay updated with the latest trends in technology, digital innovation, and business insights.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Blog Posts Section -->
+<section class="blogs-section py-5 bg-light">
+    <div class="container">
+        <div class="row g-4">
+            {% for blog in blogs %}
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="{{ loop.index * 100 }}">
+                <article class="blog-card h-100">
+                    <div class="blog-image">
+                        <img src="{{ url_for('static', filename='images/' + blog.image) }}" 
+                             alt="{{ blog.title }}" 
+                             class="img-fluid" 
+                             loading="lazy">
+                        <div class="blog-date">
+                            <span class="date-day">{{ blog.date | date }}</span>
+                        </div>
+                    </div>
+                    <div class="blog-content p-4">
+                        <h5 class="blog-title mb-3">
+                            <a href="{{ blog.url }}" class="text-decoration-none text-primary">
+                                {{ blog.title }}
+                            </a>
+                        </h5>
+                        <p class="blog-excerpt text-muted mb-3">
+                            {{ blog.excerpt }}
+                        </p>
+                        <div class="blog-meta d-flex justify-content-between align-items-center">
+                            <span class="author text-muted">
+                                <i class="fas fa-user me-1"></i>
+                                {{ blog.author }}
+                            </span>
+                            <a href="{{ blog.url }}" class="btn btn-outline-primary btn-sm">
+                                Read More
+                                <i class="fas fa-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter-section py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 mx-auto text-center">
+                <h3 class="mb-4" data-aos="fade-up">Stay Updated</h3>
+                <p class="text-muted mb-4" data-aos="fade-up" data-aos-delay="100">
+                    Subscribe to our newsletter to get the latest blog posts and tech insights delivered to your inbox.
+                </p>
+                <form class="newsletter-form" data-aos="fade-up" data-aos-delay="200">
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Enter your email" required>
+                        <button class="btn btn-primary" type="submit">
+                            Subscribe
+                            <i class="fas fa-paper-plane ms-1"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="oceanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9"/>
+      <stop offset="50%" style="stop-color:#0284c7"/>
+      <stop offset="100%" style="stop-color:#0369a1"/>
+    </linearGradient>
+    <radialGradient id="bubbles" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.8)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0.1)"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Ocean Background -->
+  <rect width="800" height="600" fill="url(#oceanBg)"/>
+  
+  <!-- Water Effect -->
+  <path d="M0,200 Q200,180 400,200 T800,200 L800,600 L0,600 Z" fill="rgba(255,255,255,0.1)"/>
+  <path d="M0,300 Q200,280 400,300 T800,300 L800,600 L0,600 Z" fill="rgba(255,255,255,0.05)"/>
+  
+  <!-- Bubbles -->
+  <circle cx="150" cy="450" r="15" fill="url(#bubbles)"/>
+  <circle cx="300" cy="350" r="8" fill="url(#bubbles)"/>
+  <circle cx="650" cy="400" r="12" fill="url(#bubbles)"/>
+  <circle cx="500" cy="500" r="6" fill="url(#bubbles)"/>
+  <circle cx="720" cy="320" r="10" fill="url(#bubbles)"/>
+  
+  <!-- Scuba Diver Silhouette -->
+  <g transform="translate(400, 300)">
+    <!-- Body -->
+    <ellipse cx="0" cy="20" rx="25" ry="40" fill="rgba(0,0,0,0.7)"/>
+    <!-- Head -->
+    <circle cx="0" cy="-20" r="20" fill="rgba(0,0,0,0.7)"/>
+    <!-- Tank -->
+    <rect x="-35" y="0" width="15" height="50" rx="7" fill="rgba(0,0,0,0.8)"/>
+    <!-- Arms -->
+    <ellipse cx="-40" cy="10" rx="8" ry="25" fill="rgba(0,0,0,0.7)" transform="rotate(-30)"/>
+    <ellipse cx="35" cy="15" rx="8" ry="25" fill="rgba(0,0,0,0.7)" transform="rotate(20)"/>
+    <!-- Flippers -->
+    <ellipse cx="-15" cy="70" rx="5" ry="15" fill="rgba(0,0,0,0.8)"/>
+    <ellipse cx="15" cy="70" rx="5" ry="15" fill="rgba(0,0,0,0.8)"/>
+  </g>
+  
+  <!-- Fish -->
+  <g transform="translate(200, 250)">
+    <ellipse cx="0" cy="0" rx="20" ry="8" fill="rgba(255,255,255,0.6)"/>
+    <path d="M-20,0 L-35,-8 L-30,0 L-35,8 Z" fill="rgba(255,255,255,0.6)"/>
+  </g>
+  
+  <g transform="translate(600, 180)">
+    <ellipse cx="0" cy="0" rx="15" ry="6" fill="rgba(255,255,255,0.4)"/>
+    <path d="M-15,0 L-25,-5 L-22,0 L-25,5 Z" fill="rgba(255,255,255,0.4)"/>
+  </g>
+  
+  <!-- Title Overlay -->
+  <rect x="0" y="0" width="800" height="120" fill="rgba(0,0,0,0.5)"/>
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="white">
+    Scuba Diving in Tarkarli
+  </text>
+  <text x="400" y="80" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="rgba(255,255,255,0.8)">
+    Underwater Adventure & Water Sports
+  </text>
+  
+  <!-- Logo Corner -->
+  <circle cx="750" cy="550" r="30" fill="rgba(255,255,255,0.9)"/>
+  <text x="750" y="558" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#0369a1">
+    IH
+  </text>
+</svg>
